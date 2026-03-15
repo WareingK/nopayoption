@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nopayoption.com/sitemap.xml
